@@ -1,0 +1,13 @@
+Machine Learning (ML) Overview
+==============================
+Machine Learning is a subset of Artificial Intelligence (AI) that enables systems to learn patterns from data and make decisions without being explicitly programmed.
+
+Key Types of Machine Learning:
+1. Supervised Learning: Training models on labeled data (e.g., Linear Regression, Decision Trees).
+2. Unsupervised Learning: Finding hidden patterns in unlabeled data (e.g., K-Means Clustering, PCA).
+3. Reinforcement Learning: Learning through trial and error using rewards and penalties.
+
+Common Libraries:
+- Scikit-learn
+- TensorFlow
+- PyTorch

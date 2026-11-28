@@ -1,0 +1,13 @@
+Python Programming Fundamentals
+===============================
+Python is a high-level, interpreted programming language known for its readability and massive ecosystem.
+
+Why Python is Best for AI & Data Science:
+1. Simple Syntax: Easy to read, write, and maintain.
+2. Rich Libraries: Tools like NumPy, Pandas, and Matplotlib simplify data manipulation.
+3. Strong Community: Extensive documentation and open-source support.
+
+Core Concepts to Master:
+- Data Structures (Lists, Dictionaries, Sets, Tuples)
+- Object-Oriented Programming (Classes & Objects)
+- File Handling & Virtual Environments (venv / uv)
